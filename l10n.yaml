@@ -1,0 +1,13 @@
+# arb-dir: assets/locales
+# template-arb-file: app_en.arb
+# output-localization-file: app_localizations.dart
+# nullable-getter: false
+
+
+arb-dir: assets/locales
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+nullable-getter: false
+# Add these two lines:
+synthetic-package: false
+output-dir: lib/l10n/generated
